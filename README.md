@@ -268,6 +268,7 @@ A collection of Python libraries for efficient data manipulation, cleaning, visu
 - [Feature Selector](https://github.com/WillKoehrsen/feature-selector) - Tool for dimensionality reduction of machine learning datasets.
 - [Category Encoders](https://github.com/scikit-learn-contrib/category_encoders) - Extensive collection of categorical variable encoders.
 - [Imbalanced Learn](https://github.com/scikit-learn-contrib/imbalanced-learn) - Handling imbalanced datasets.
+- [scikit-link](https://github.com/rodrigo-arenas/scikit-link) - Machine learning on multiple related tables: relational features, decision trees, forests and gradient boosting with the scikit-learn API.
 
 [⬆ back to contents](#contents)
 
