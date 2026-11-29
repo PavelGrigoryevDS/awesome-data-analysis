@@ -324,6 +324,7 @@ SQL tutorials and database design principles.
 - [AnimateSQL](https://animatesql.com/) - Interactive tool that visualizes the step-by-step execution of SQL queries.
 - [SQL Tips and Tricks](https://github.com/ben-nour/SQL-tips-and-tricks) - Useful SQL techniques and optimizations for data analysis.
 - [Practice Window Functions](https://www.practicewindowfunctions.com) - Free interactive SQL tutorial site focused on mastering window functions through 80+ hands-on problems with hints and solutions.
+- [sqlstreak](https://sqlstreak.com/sql) - Free SQL guides, error explanations and practice sets; every example runs in the browser on real PostgreSQL and SQLite.
 
 [⬆ back to contents](#contents)
 
@@ -1569,6 +1570,7 @@ A collection of cheatsheets across various domains to aid in quick reference and
 
 - [Quick SQL Cheatsheet](https://github.com/enochtangg/quick-SQL-cheatsheet) - Handy SQL reference guide.
 - [PostgreSQL Cheatsheet](https://www.postgresonline.com/downloads/special_feature/postgresql83_psql_cheatsheet.pdf) - A handy reference for the most common PostgreSQL psql commands and queries.
+- [SQL Cheat Sheet: PostgreSQL and SQLite](https://sqlstreak.com/sql-cheat-sheet) - Everyday SQL on one page, with the PostgreSQL and SQLite differences side by side.
 
 [⬆ back to contents](#contents)
 
