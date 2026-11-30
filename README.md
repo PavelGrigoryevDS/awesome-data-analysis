@@ -770,6 +770,7 @@ A collection of tools for building, deploying, and managing data pipelines and i
 - [Kestra](https://github.com/kestra-io/kestra) - An open-source, event-driven orchestrator that simplifies data workflow management.
 - [Conductor](https://github.com/conductor-oss/conductor) - Orchestration engine for running complex, multi-step workflows and business processes.
 - [Dex](https://github.com/exmergo/dex) - Agent skills for analytics engineering on dbt: read-only warehouse profiling, PII flags, verified joins, reviewable model edits, and schema-drift detection.
+- [jsonl-flatten-pii-cli](https://github.com/hanzili/jsonl-flatten-pii-cli) - Zero-dependency Node.js CLI and library for flattening nested JSONL/NDJSON to RFC-4180 CSV, local PII redaction/SHA-256 hashing, and PostgreSQL/BigQuery/Snowflake DDL inference.
 
 [⬆ back to contents](#contents)
 
