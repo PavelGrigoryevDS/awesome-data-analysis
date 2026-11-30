@@ -1470,6 +1470,7 @@ A variety of resources to help you prepare for interviews and enhance your resum
 - [InterviewBit - SQL Interview Questions](https://www.interviewbit.com/sql-interview-questions/) - Collection of SQL interview questions.
 - [StrataScratch](https://www.stratascratch.com/) - Platform with real data science interview questions from top companies.
 - [LeetCode Patterns](https://github.com/seanprashad/leetcode-patterns) - Curated collection of coding patterns and strategies for technical interviews.
+- [Aethel](https://aethel.pro/practice) - Free AI interview practice for developers, including a data and ML role, no account.
 - [Bartosz Jarocki's CV](https://github.com/BartoszJarocki/cv) - Modern, open-source technical resume template and example.
 - [Awesome-CV](https://github.com/posquit0/Awesome-CV) - Professional CV and resume templates built with LaTeX.
 - [Reactive-Resume](https://github.com/AmruthPillai/Reactive-Resume) - Open-source resume builder with multiple templates and customization options.
