@@ -574,6 +574,7 @@ A list of libraries and tools for web scraping.
 - [Helium](https://github.com/mherrmann/helium) - High-level Selenium wrapper for easier web automation.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - A framework for building web scrapers and crawlers.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Advanced web crawling framework designed for AI and data extraction tasks.
+- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) - TypeScript CLI and local MCP server for collecting Google Trends interest, related queries, and calibrated daily search volume estimates.
 
 [⬆ back to contents](#contents)
 
