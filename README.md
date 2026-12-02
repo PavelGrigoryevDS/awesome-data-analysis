@@ -1439,6 +1439,8 @@ A collection of resources for accessing datasets and data sources for analysis a
 - [LLM Datasets](https://github.com/mlabonne/llm-datasets) - A collection of datasets and resources for training and fine-tuning Large Language Models (LLMs).
 - [Unsplash Datasets](https://github.com/unsplash/datasets) - A collection of datasets from Unsplash, useful for computer vision and research.
 - [Awesome JSON Datasets](https://github.com/jdorfman/awesome-json-datasets?tab=readme-ov-file#bitcoin) - A curated list of awesome JSON datasets that are publicly available without authentication.
+- [World Bank Macro Indicators MCP](https://github.com/theluckystrike/world-bank-macro-indicators-mcp) - Open-source Model Context Protocol (MCP) server querying live World Bank v2 macroeconomic, finance, and ESG indicators (GDP, CPI inflation, unemployment, debt, CO2) across 200+ economies with a free keyless hosted endpoint.
+- [SEC EDGAR Filings 10-K and 8-K MCP](https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp) - Open-source Model Context Protocol (MCP) server exposing live U.S. SEC EDGAR company filings (10-K, 10-Q, 8-K), Form 4 insider trades, and XBRL financial facts with a free keyless hosted endpoint.
 
 [⬆ back to contents](#contents)
 
