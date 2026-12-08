@@ -574,6 +574,7 @@ A list of libraries and tools for web scraping.
 - [Helium](https://github.com/mherrmann/helium) - High-level Selenium wrapper for easier web automation.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - A framework for building web scrapers and crawlers.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Advanced web crawling framework designed for AI and data extraction tasks.
+- [SearchApi](https://www.searchapi.io/) - Real-time SERP API that returns Google (web, Maps, Shopping, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and 100+ other engines as structured JSON.
 
 [⬆ back to contents](#contents)
 
