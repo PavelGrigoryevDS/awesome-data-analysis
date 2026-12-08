@@ -1106,6 +1106,7 @@ ogrammatically.
 - [ChatTTS](https://github.com/2noise/ChatTTS) - Generative TTS model optimized for natural, expressive daily dialogue with fine-grained prosody control.
 - [NeuTTS](https://github.com/neuphonic/neutts) - On-device TTS model with instant voice cloning from audio samples..
 - [Everything Claude Code](https://github.com/affaan-m/everything-claude-code) - Collection of resources, guides, and tools for effective Claude Code AI assistant use.
+- [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) - Spec-first data analysis plugin that fingerprints and locks the question and method before any data is opened, then has a memoryless reviewer check the result.
 
 [⬆ back to contents](#contents)
 
