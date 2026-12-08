@@ -1001,7 +1001,7 @@ A collection of resources focused on AI applications and platforms.
 - [500 AI Agents Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - 500+ AI agent projects with code for learning and inspiration.
 - [Generative AI](https://github.com/genieincodebottle/generative-ai) - Roadmap and resources for mastering generative AI technologies.
 - [Awesome N8N](https://github.com/restyler/awesome-n8n) - Collection of templates, integrations, and resources for the n8n automation platform.
-- [Free Llm Api Resources](https://github.com/cheahjs/free-llm-api-resources) - Up-to-date list of free APIs for accessing large language models (LLMs).
+- [Free Llm Api Resources](https://github.com/mnfst/awesome-free-llm-apis) - Up-to-date list of free APIs for accessing large language models (LLMs).
 
 [⬆ back to contents](#contents)
 
