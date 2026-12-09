@@ -1439,6 +1439,7 @@ A collection of resources for accessing datasets and data sources for analysis a
 - [LLM Datasets](https://github.com/mlabonne/llm-datasets) - A collection of datasets and resources for training and fine-tuning Large Language Models (LLMs).
 - [Unsplash Datasets](https://github.com/unsplash/datasets) - A collection of datasets from Unsplash, useful for computer vision and research.
 - [Awesome JSON Datasets](https://github.com/jdorfman/awesome-json-datasets?tab=readme-ov-file#bitcoin) - A curated list of awesome JSON datasets that are publicly available without authentication.
+- [Global Cost of Living & Tech Pay 2026](https://github.com/Tivrin/global-cost-of-living-and-tech-pay-2026) - Open MIT-licensed CSV/JSON dataset and Python analyzer comparing 2026 employer-stated tech and finance compensation, tax rates, 1BHK rent, PPP index, and monthly USD savings across major global tech and finance hubs.
 
 [⬆ back to contents](#contents)
 
