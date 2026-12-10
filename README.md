@@ -516,6 +516,7 @@ A list of leading tools and platforms for data visualization and dashboard creat
 - [Apache Superset](https://superset.apache.org) - Open-source data exploration and visualization platform.
 - [Preset](https://preset.io/) - A platform for modern business intelligence, providing a hosted version of Apache Superset.
 - [Metabase](https://github.com/metabase/metabase) - The simplest way to get analytics and business intelligence for everyone in your company.
+- [DataLumio](https://datalumio.co) - AI data analysis platform that turns uploaded spreadsheets into statistical tests, charts and dashboards without code.
 - [Redash](https://github.com/getredash/redash) - Tool for visualizing and sharing data insights.
 - [Grafana](https://grafana.com) - Dashboarding and monitoring tool.
 - [Datawrapper](https://github.com/datawrapper/datawrapper) - User-friendly chart and map creation tool.
