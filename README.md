@@ -1474,6 +1474,7 @@ A variety of resources to help you prepare for interviews and enhance your resum
 - [Awesome-CV](https://github.com/posquit0/Awesome-CV) - Professional CV and resume templates built with LaTeX.
 - [Reactive-Resume](https://github.com/AmruthPillai/Reactive-Resume) - Open-source resume builder with multiple templates and customization options.
 - [Best Resume Ever](https://github.com/salomonelli/best-resume-ever) - Collection of modern resume templates and CV examples.
+- [Doc Tool Shed Résumé Builder](https://doctoolshed.com/resume/) - Create a résumé in a browser and download an editable Word copy or a PDF without registering.
 
 [⬆ back to contents](#contents)
 
