@@ -313,6 +313,7 @@ SQL tutorials and database design principles.
 - [MySQL Tutorial by W3Resource](https://www.w3resource.com/mysql/mysql-tutorials.php) - Tutorial for MySQL.
 - [MongoDB Tutorial by W3Resource](https://www.w3resource.com/mongodb/nosql.php) - Tutorial for MongoDB.
 - [EverSQL](https://www.eversql.com/) - AI-powered SQL query optimization and database observability tool.
+- [SQL Query Checker](https://sqlquest.app/sql-query-checker/) - Free in-browser check for SQL that runs but returns wrong rows (NOT IN with NULLs, = NULL, a LEFT JOIN undone by WHERE, implicit cross joins, integer division), with the fix; no signup.
 - [Awesome Database Learning](https://github.com/pingcap/awesome-database-learning) - Educational resources on database internals, distributed systems, and storage.
 - [Awesome Postgres](https://github.com/dhamaniasad/awesome-postgres) - A curated list of awesome PostgreSQL software, libraries, tools and resources.
 - [Awesome MySql](https://github.com/shlomi-noach/awesome-mysql) - A curated list of awesome MySQL software, libraries, tools and resources.
