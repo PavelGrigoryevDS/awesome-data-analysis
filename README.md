@@ -246,6 +246,7 @@ A collection of Python libraries for efficient data manipulation, cleaning, visu
 #### Data Quality & Validation
 
 - [PyOD](https://github.com/yzhao062/pyod) - Outlier and anomaly detection.
+- [pybenford](https://github.com/anirbanmukherjee2709/pybenford) - Benford's Law digit tests for spotting fabricated or manipulated numbers in financial and audit data.
 - [Alibi Detect](https://github.com/SeldonIO/alibi-detect) - Outlier, adversarial and drift detection.
 - [Pandera](https://github.com/unionai-oss/pandera) - Data validation through declarative schemas.
 - [Cerberus](https://github.com/pyeve/cerberus) - Data validation through schemas.
