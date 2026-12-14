@@ -384,6 +384,7 @@ A collection of libraries and drivers for seamless database access and interacti
 - [Records](https://github.com/kennethreitz-archive/records) - SQL queries to databases via Python syntax.
 - [Dataset](https://github.com/pudo/dataset) - JSON-like interface for working with SQL databases.
 - [SQLGlot](https://github.com/tobymao/sqlglot) - A no-dependency SQL parser, transpiler, and optimizer for Python.
+- [QuorumProof Spreadsheet Compare](https://quorumproof.com/tools/spreadsheet-compare/) - Free browser-based CSV and Excel diff tool that matches rows by key and highlights changed values locally without uploading files.
 
 [⬆ back to contents](#contents)
 
