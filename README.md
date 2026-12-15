@@ -324,6 +324,7 @@ SQL tutorials and database design principles.
 - [AnimateSQL](https://animatesql.com/) - Interactive tool that visualizes the step-by-step execution of SQL queries.
 - [SQL Tips and Tricks](https://github.com/ben-nour/SQL-tips-and-tricks) - Useful SQL techniques and optimizations for data analysis.
 - [Practice Window Functions](https://www.practicewindowfunctions.com) - Free interactive SQL tutorial site focused on mastering window functions through 80+ hands-on problems with hints and solutions.
+- [Find Missing Invoice and Payment References in SQLite](https://github.com/israeldi/israeldi/blob/main/sql-invoice-reference-exercise.md) - A worked exercise on keeping unmatched references visible when two exports have identical totals.
 
 [⬆ back to contents](#contents)
 
