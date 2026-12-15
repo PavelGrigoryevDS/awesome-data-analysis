@@ -854,6 +854,7 @@ A collection of resources to help you learn and apply machine learning concepts 
 - [Understanding Deep Learning](https://udlbook.github.io/udlbook/) - Comprehensive and accessible textbook on deep learning fundamentals.
 - [Deep Learning Papers Reading Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) - Curated roadmap of seminal deep learning papers for newcomers.
 - [Applied ML](https://github.com/eugeneyan/applied-ml) - Curated resources and tools for applied machine learning in industry.
+- [AI Paper Notes (English Edition)](https://github.com/zhaoyang97/Paper-Notes-en) - Structured notes for exploring machine learning research by conference or topic.
 - [Annotated deep learning paper implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) - Implementations of deep learning papers with annotated code.
 - [Ml From Scratch](https://github.com/eriklindernoren/ML-From-Scratch) - Core machine learning algorithms implemented in Python from scratch.
 - [Awesome Ai Ml Resources](https://github.com/armankhondker/awesome-ai-ml-resources) - Carefully curated list of AI/ML books, courses, and practical tools.
