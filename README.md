@@ -154,6 +154,7 @@ A collection of resources for learning and mastering Python programming.
 - [W3Schools Python](https://www.w3schools.com/python/) - A beginner-friendly tutorial and reference for the Python programming language.
 - [Tanu N Prabhu Python](https://github.com/Tanu-N-Prabhu/Python/tree/master) - This repository helps you understand Python from scratch.
 - [Think Python](https://github.com/AllenDowney/ThinkPython) - Jupyter notebooks and other resources for Think Python by Allen Downey.
+- [Paul's Python Course](https://paulspythoncourse.com) - A free, browser-based Python course where you learn by building 116 projects, from print() to machine learning.
 
 [⬆ back to contents](#contents)
 
