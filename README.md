@@ -770,6 +770,7 @@ A collection of tools for building, deploying, and managing data pipelines and i
 - [Kestra](https://github.com/kestra-io/kestra) - An open-source, event-driven orchestrator that simplifies data workflow management.
 - [Conductor](https://github.com/conductor-oss/conductor) - Orchestration engine for running complex, multi-step workflows and business processes.
 - [Dex](https://github.com/exmergo/dex) - Agent skills for analytics engineering on dbt: read-only warehouse profiling, PII flags, verified joins, reviewable model edits, and schema-drift detection.
+- [DiffToRule](https://github.com/codercor/difftorule) - Open-source tool that learns deterministic rules and ANSI/Postgres CTE SQL from before-and-after CSV/Excel edits, catching ambiguous holdouts via counterfactual Q(x) questions.
 
 [⬆ back to contents](#contents)
 
