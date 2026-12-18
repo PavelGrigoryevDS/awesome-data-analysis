@@ -574,6 +574,7 @@ A list of libraries and tools for web scraping.
 - [Helium](https://github.com/mherrmann/helium) - High-level Selenium wrapper for easier web automation.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - A framework for building web scrapers and crawlers.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Advanced web crawling framework designed for AI and data extraction tasks.
+- [MaxGrowth AI Visibility & Crawler Audit](https://maxgrowth.ai/en/services/ai-citation-recovery-audit.html) - Free no-signup AI search visibility benchmark and Generative Engine Optimization (GEO) citation audit for ChatGPT, Gemini, and Perplexity ([AI Visibility Test](https://maxgrowth.ai/en/research/ai-visibility-test.html)).
 
 [⬆ back to contents](#contents)
 
