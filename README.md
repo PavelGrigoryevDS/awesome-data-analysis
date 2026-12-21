@@ -574,6 +574,7 @@ A list of libraries and tools for web scraping.
 - [Helium](https://github.com/mherrmann/helium) - High-level Selenium wrapper for easier web automation.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - A framework for building web scrapers and crawlers.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Advanced web crawling framework designed for AI and data extraction tasks.
+- [DataToll](https://github.com/ByKite/datatoll-mcp) - Free zero-auth MCP server and REST API for querying 8 structured web data sources (Google Patents, Shopify catalogs, ATS jobs, Google Ads, app reviews, YouTube transcripts, Telegram channels, and UK Companies House).
 
 [⬆ back to contents](#contents)
 
