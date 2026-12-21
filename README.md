@@ -210,6 +210,7 @@ A collection of Python libraries for efficient data manipulation, cleaning, visu
 - [Numba](https://github.com/numba/numba) - A JIT compiler that translates a subset of Python and NumPy code into fast machine code.
 - [Pandas Stubs](https://github.com/pandas-dev/pandas-stubs) - Type stubs for pandas, improves IDE autocompletion.
 - [Petl](https://github.com/petl-developers/petl) - ETL tool for data cleaning and transformation.
+- [ATS Jobs Salary Normalizer](https://github.com/devtino2605/ats-jobs-salary-normalizer) - Zero-dependency Python library and CLI for parsing and normalizing multi-currency compensation bands across ATS job feeds.
 
 [⬆ back to contents](#contents)
 
