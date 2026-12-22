@@ -1437,6 +1437,7 @@ A collection of resources for accessing datasets and data sources for analysis a
 - [NLP Datasets](https://github.com/niderhoff/nlp-datasets) - A curated list of datasets for natural language processing (NLP) tasks.
 - [TorchVision Datasets](https://github.com/pytorch/vision) - The torchvision.datasets module provides many built-in computer vision datasets.
 - [LLM Datasets](https://github.com/mlabonne/llm-datasets) - A collection of datasets and resources for training and fine-tuning Large Language Models (LLMs).
+- [ModelSpeeds Open Data](https://github.com/lorem111/modelspeeds-data) - Daily open JSON/CSV dataset of 81 hosted LLM models tracking OpenRouter pricing, context lengths, endpoint counts, and measured snapshot TTFT/throughput probes, with a live CORS-enabled JSON feed (`https://modelspeeds.com/data/models.json`). MIT.
 - [Unsplash Datasets](https://github.com/unsplash/datasets) - A collection of datasets from Unsplash, useful for computer vision and research.
 - [Awesome JSON Datasets](https://github.com/jdorfman/awesome-json-datasets?tab=readme-ov-file#bitcoin) - A curated list of awesome JSON datasets that are publicly available without authentication.
 
