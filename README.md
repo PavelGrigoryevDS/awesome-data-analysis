@@ -1439,6 +1439,7 @@ A collection of resources for accessing datasets and data sources for analysis a
 - [LLM Datasets](https://github.com/mlabonne/llm-datasets) - A collection of datasets and resources for training and fine-tuning Large Language Models (LLMs).
 - [Unsplash Datasets](https://github.com/unsplash/datasets) - A collection of datasets from Unsplash, useful for computer vision and research.
 - [Awesome JSON Datasets](https://github.com/jdorfman/awesome-json-datasets?tab=readme-ov-file#bitcoin) - A curated list of awesome JSON datasets that are publicly available without authentication.
+- [TRPData Empirical Corpus](https://github.com/lorem111/trpdata-corpus) - Aggregated computational sociology dataset quantifying 89 themes and 322 taxonomy leaves across 10,266 high-engagement historical posts (2013-2026, >=100 score threshold). JSON/CSV aggregates only (no raw post text or usernames), with codebook and citation metadata, CC BY 4.0.
 
 [⬆ back to contents](#contents)
 
