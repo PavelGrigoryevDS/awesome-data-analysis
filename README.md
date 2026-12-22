@@ -574,6 +574,7 @@ A list of libraries and tools for web scraping.
 - [Helium](https://github.com/mherrmann/helium) - High-level Selenium wrapper for easier web automation.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - A framework for building web scrapers and crawlers.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Advanced web crawling framework designed for AI and data extraction tasks.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Finds free proxies, checks them on the site you need and lets you use them right away.
 
 [⬆ back to contents](#contents)
 
