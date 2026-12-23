@@ -1262,6 +1262,7 @@ A collection of resources to enhance productivity.
 - [Puter](https://github.com/HeyPuter/puter) - An open-source, browser-based computing environment and cloud OS.
 - [Milkdown](https://github.com/Milkdown/milkdown) - Plugin-driven, WYSIWYG markdown editor framework inspired by Typora.
 - [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) - AI tool for bilingual scientific PDF translation preserving formulas, charts, and layout.
+- [Pagora](https://trypagora.com/) - Turn reports, summary spreadsheets (.xlsx/.csv/.tsv), notes, and rough drafts into source-faithful slide decks to present online or export as editable PowerPoint (.pptx).
 
 [⬆ back to contents](#contents)
 
