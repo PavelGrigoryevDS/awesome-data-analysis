@@ -1439,6 +1439,7 @@ A collection of resources for accessing datasets and data sources for analysis a
 - [LLM Datasets](https://github.com/mlabonne/llm-datasets) - A collection of datasets and resources for training and fine-tuning Large Language Models (LLMs).
 - [Unsplash Datasets](https://github.com/unsplash/datasets) - A collection of datasets from Unsplash, useful for computer vision and research.
 - [Awesome JSON Datasets](https://github.com/jdorfman/awesome-json-datasets?tab=readme-ov-file#bitcoin) - A curated list of awesome JSON datasets that are publicly available without authentication.
+- [FinHot](https://finhot.wangdada8208.xyz/en/agent) - Free bilingual (EN/ZH) financial news and market intelligence feed with a read-only REST API, OpenAPI 3.1 spec, RSS feeds, and 7-tool zero-auth remote MCP server.
 
 [⬆ back to contents](#contents)
 
