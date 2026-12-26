@@ -1038,6 +1038,7 @@ ogrammatically.
 - [Dr. Claw](https://github.com/OpenLAIR/dr-claw) - Open-source research workspace for literature surveys, local experiments, data analysis, and paper writing with multiple AI agent backends.
 - [Gptme](https://github.com/gptme/gptme) - AI agent CLI that writes code, uses terminal, browses web, and runs locally.
 - [Rowboat](https://github.com/rowboatlabs/rowboat) - Open-source AI coworker that learns from your emails/meetings to automate drafting, prep, and tasks.
+- [Orkas](https://orkas.ai/use/data-analysis/) - Open-source, local-first desktop AI workspace that coordinates agents for data analysis workflows, including reviewing CSVs and producing reports.
 - [FutureSearch SDK](https://github.com/futuresearch/futuresearch-python) - Python SDK that dispatches parallel web-research agents across
   table rows, synthesizing multi-agent findings into structured columns.
 - [Personal Ai Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) - Framework for building a personal AI assistant with memory, skills, and learning ability.
