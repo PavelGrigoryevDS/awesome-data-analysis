@@ -287,6 +287,7 @@ A collection of Python libraries for efficient data manipulation, cleaning, visu
 - [Joblib](https://github.com/joblib/joblib) - A lightweight pipelining library for Python, particularly useful for saving and loading large NumPy arrays.
 - [ImageIO](https://github.com/imageio/imageio) - A library that provides an easy interface to read and write a wide range of image data.
 - [Texthero](https://github.com/jbesomi/texthero) - Text preprocessing, representation and visualization.
+- [qstocks-filing-tool](https://github.com/Mine-FNL/qstocks-filing-tool) - Turns a PDF financial report into lossless filing JSON, checking balance-sheet math identities before the result is saved.
 - [Geopandas](https://github.com/geopandas/geopandas) - Geographic data operations with pandas.
 - [NetworkX](https://github.com/networkx/networkx) - Network analysis and graph theory.
 - [Chardet](https://github.com/chardet/chardet) - Python library to detect the character encoding of text and files.
