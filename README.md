@@ -794,6 +794,7 @@ A selection of resources for learning and applying natural language processing i
 - [Hands on NLTK Tutorial](https://github.com/hb20007/hands-on-nltk-tutorial) - The hands-on NLTK tutorial for NLP in Python.
 - [YSDA NLP Course](https://github.com/yandexdataschool/nlp_course) - Yandex School of Data Analysis course on Natural Language Processing.
 - [The NLP Pandect](https://github.com/ivan-bilan/The-NLP-Pandect) - Comprehensive NLP guide covering theory, models, and practical implementations.
+- [Transformers from Scratch to Production](https://modelsofmind.com/teaching/transformers-from-scratch/) - A free course that builds a translator in PyTorch, from the tokenizer to a Docker image.
 
 [⬆ back to contents](#contents)
 
