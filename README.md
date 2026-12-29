@@ -1733,6 +1733,7 @@ A curated list of other awesome lists on various topics and technologies.
 - [Awesome Zsh Plugins](https://github.com/unixorn/awesome-zsh-plugins) - Massive collection of plugins, themes, and resources for customizing Zsh.
 - [Books](https://github.com/linsa-io/books) - Collection of links to free technical books on programming, databases, DevOps, and analytics.
 - [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) - Largest multilingual collection of free programming books and learning materials.
+- [Student Perks Anywhere](https://github.com/mamun-abdu/student-perks-anywhere) - Free tools, courses and fellowships for students outside the US, including data and ML resources.
 
 [⬆ back to contents](#contents)
 
