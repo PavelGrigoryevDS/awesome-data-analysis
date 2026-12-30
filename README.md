@@ -1385,6 +1385,7 @@ A collection of resources to enhance skills and advance your career in data anal
 - [Hugging Face Tasks](https://huggingface.co/tasks) - Hands-on practice with specific NLP and machine learning tasks using real models.
 - [Awesome LeetCode Resources](https://github.com/ashishps1/awesome-leetcode-resources) - Collection of curated resources and strategies for LeetCode practice.
 - [Leetcode Company Wise Problems](https://github.com/liquidslr/leetcode-company-wise-problems) - Company-wise Leetcode problems for interview preparation.
+- [Coffee Shop Sales Exercise](https://dshapp.ai/examples/cafe-sales) - Reconcile weekly sales across three stores using a downloadable CSV and an interactive dashboard.
 
 [⬆ back to contents](#contents)
 
