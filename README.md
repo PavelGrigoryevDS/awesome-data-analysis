@@ -524,6 +524,7 @@ A list of leading tools and platforms for data visualization and dashboard creat
 - [Google Data Studio](https://datastudio.google.com) - Free tool for creating interactive dashboards and reports.
 - [Rath](https://github.com/Kanaries/Rath) - Next-generation automated data exploratory analysis and visualization platform.
 - [Kibana](https://github.com/elastic/kibana) - The official visualization and dashboarding tool for the Elastic Stack (Elasticsearch, Logstash, Beats).
+- [MijaScope](https://github.com/XJOC/mijhar) - Turn your database into dashboards your whole team can read. Open source, and light enough for a 1 GB server.
 
 [⬆ back to contents](#contents)
 
