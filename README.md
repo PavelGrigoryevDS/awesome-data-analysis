@@ -1045,6 +1045,7 @@ ogrammatically.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - AI browser automation using LLMs & computer vision. Playwright-compatible SDK + no-code workflows.
 - [OpenWork](https://github.com/different-ai/openwork) - Open-source desktop alternative to Claude Cowork for running agents, skills, and MCP locally with team collaboration features.
 - [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) - Agentic LLM for autonomous data science, which can autonomously complete a wide range of data-centric tasks without human intervention.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare recorded observations across agent workflow runs and locate the step where reported token usage changed.
 
 
 #### Development Frameworks & Tools
