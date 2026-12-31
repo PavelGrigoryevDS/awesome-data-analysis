@@ -959,6 +959,7 @@ Platforms and utilities for deploying, monitoring, and maintaining ML systems.
 - [SQLFlow](https://github.com/sql-machine-learning/sqlflow) - Brings machine learning capabilities to SQL, enabling model training and prediction using SQL syntax.
 - [Jina AI Serve](https://github.com/jina-ai/serve) - Framework for building and deploying AI services that communicate via gRPC, HTTP and WebSockets.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Unified interface to call all LLM APIs (OpenAI, Anthropic, Cohere, etc.) with consistent output formatting.
+- [LogBrew](https://logbrew.co) - Application monitoring, error tracking, structured logs, distributed tracing, metrics, and product analytics with MIT-licensed Python SDKs and a hosted MCP server for AI coding agents.
 
 [⬆ back to contents](#contents)
 
