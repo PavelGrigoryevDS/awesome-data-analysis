@@ -1569,6 +1569,7 @@ A collection of cheatsheets across various domains to aid in quick reference and
 
 - [Quick SQL Cheatsheet](https://github.com/enochtangg/quick-SQL-cheatsheet) - Handy SQL reference guide.
 - [PostgreSQL Cheatsheet](https://www.postgresonline.com/downloads/special_feature/postgresql83_psql_cheatsheet.pdf) - A handy reference for the most common PostgreSQL psql commands and queries.
+- [DeskCheatSheet SQL & Regex Cheat Sheets](https://deskcheatsheet.com/sql-regex/) - Free copy-ready SQL and regex references, plus a client-side SQL formatter and regex tester; no sign-up.
 
 [⬆ back to contents](#contents)
 
