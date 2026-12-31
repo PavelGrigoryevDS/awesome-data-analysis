@@ -1439,6 +1439,7 @@ A collection of resources for accessing datasets and data sources for analysis a
 - [LLM Datasets](https://github.com/mlabonne/llm-datasets) - A collection of datasets and resources for training and fine-tuning Large Language Models (LLMs).
 - [Unsplash Datasets](https://github.com/unsplash/datasets) - A collection of datasets from Unsplash, useful for computer vision and research.
 - [Awesome JSON Datasets](https://github.com/jdorfman/awesome-json-datasets?tab=readme-ov-file#bitcoin) - A curated list of awesome JSON datasets that are publicly available without authentication.
+- [Sumlator Open Web Infrastructure Datasets](https://github.com/tqpqpqp/sumlator-open-datasets) - 16 CC BY 4.0 SHA-256-verified Apache Parquet (ZSTD) and CSV datasets (204,672 rows, 331 columns, DuckDB-ready) covering global domain rankings, tech stacks, 500-ASN hosting security posture, DNS/email/TLS CA ecosystems, AI crawler policies, and aggregate web CVE telemetry.
 
 [⬆ back to contents](#contents)
 
