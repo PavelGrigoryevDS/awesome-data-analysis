@@ -1083,6 +1083,7 @@ ogrammatically.
 - [RAGAS](https://github.com/vibrantlabsai/ragas) - Evaluation toolkit for LLM apps. Metrics, test generation, and insights for optimizing RAG pipelines and agents.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability platform. Tracing, datasets, experiments, and playground for troubleshooting and evaluating LLM apps.
 - [WFGY](https://github.com/onestardao/WFGY) - Open-source debugging infrastructure for RAG and AI agents. Includes 16-problem RAG failure map and TXT stress-test engine.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - AiEnsured agentest, an Agentic AI Testing platform. Checks recorded AI agent traces offline with deterministic rules.
 
 #### End-User Applications
 
