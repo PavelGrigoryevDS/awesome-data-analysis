@@ -1765,6 +1765,7 @@ A wide range of resources and tools designed to facilitate learning, development
 - [A To Z Resources For Students](https://github.com/dipakkr/A-to-Z-Resources-for-Students) - Comprehensive list of free resources for students learning programming and tech.
 - [Summer Internships](https://github.com/SimplifyJobs/Summer2026-Internships) - Up-to-date list of summer internships in tech with deadline tracking.
 - [Football Analytics](https://github.com/eddwebster/football_analytics) - Open learning course and toolkit for football data analysis with Python and R.
+- [RowLatch Free CSV Preflight Check](https://rowlatch.crisplo.com/free-csv-check) - Browser-local supplier CSV and XLSX preflight validator that catches Excel E+11 scientific-notation barcodes, stripped leading-zero SKUs, and European semicolon decimal shifts with zero file upload.
 
 [⬆ back to contents](#contents)
 
